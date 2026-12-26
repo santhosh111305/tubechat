@@ -2,8 +2,6 @@
 
 A Chrome side-panel extension that summarises a YouTube video and lets you chat with it. Answers are grounded in the video's transcript using Retrieval-Augmented Generation (RAG).
 
-![TubeChat demo](screenshots/demo.png)
-
 ## Features
 - One-click summary in the Chrome side panel (long videos: up to 8 sampled sections, then merged)
 - Chat with the video; answers use only the 2 most relevant transcript chunks
