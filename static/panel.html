@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TubeChat</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="brand"><img src="icons/icon48.png" alt="" width="20" height="20"><span>TubeChat</span></div>
+    <button id="btn-settings" class="ghost" type="button" aria-expanded="false" aria-controls="settings">Settings</button>
+  </header>
+
+  <main id="main">
+    <section id="settings" class="settings" hidden>
+      <label for="key">Groq API key</label>
+      <div class="row">
+        <input id="key" type="password" autocomplete="off" spellcheck="false" placeholder="gsk_…">
+        <button id="save-key" type="button">Save</button>
+      </div>
+      <p class="hint">Stored only in this browser (chrome.storage.local). Used for the summary and answers.</p>
+      <label for="model">Model</label>
+      <div class="row">
+        <select id="model" disabled><option>Save a key to load models</option></select>
+        <button id="reload-models" type="button" class="ghost">Reload</button>
+      </div>
+      <p id="settings-msg" class="hint" role="status"></p>
+      <button id="clear-cache" type="button" class="link">Clear saved videos</button>
+    </section>
+
+    <section id="empty" class="empty" hidden>
+      <h2>Open a YouTube video</h2>
+      <p>Switch to a video tab and TubeChat will fetch its transcript, write a summary, and let you ask questions about it.</p>
+    </section>
+
+    <section id="video" hidden>
+      <h1 id="vtitle"></h1>
+      <ul id="steps" class="steps"></ul>
+      <article id="summary" class="summary"></article>
+      <div id="chat" class="chat" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <form id="composer" class="composer" hidden>
+    <textarea id="q" rows="1" placeholder="Ask something about this video…"></textarea>
+    <button id="send" type="submit">Ask</button>
+  </form>
+
+  <script src="panel.js"></script>
+</body>
+</html>

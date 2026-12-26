@@ -1,0 +1,19 @@
+{
+  "name": "tubechat",
+  "version": "1.0.0",
+  "description": "YouTube summary + RAG chat Chrome extension (MV3)",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test/unit.mjs && node test/smoke.mjs && node test/content.mjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "4.3.2",
+    "esbuild": "0.28.2",
+    "groq-sdk": "1.6.0"
+  },
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "jsdom": "31.2.0"
+  }
+}
